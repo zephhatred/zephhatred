@@ -31,7 +31,7 @@
 <span style="color: #f1eae1;">doubles DNI</span>
 <br>
 
-<img src="ggg.png" width="80">
+<img src="ggg.png" width="100">
 
 <br>
 
