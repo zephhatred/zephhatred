@@ -15,7 +15,7 @@
 </td>
 <td width="55%" align="center">
 
-<img src="gggg.png" width="80%">
+<img src="gggg.png" width="100%" style="max-width: 250px;">
 
 <br>
 
