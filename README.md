@@ -28,7 +28,6 @@
 
 <span style="color: #704278;">YUMES/DBL DNI PLSS</span>
 
-<br><br>
 
 <img src="ggg.png" width="2000%">
 
