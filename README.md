@@ -1,5 +1,5 @@
 <div align="center">
-<table width="1000000%" cellpadding="5">
+<table width="1000000%" cellpadding="1">
 <tr>
 <td width="38%" valign="middle" align="center">
 
