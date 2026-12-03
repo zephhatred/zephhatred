@@ -26,9 +26,8 @@
 
 ଘ(⸝⸝◞ ̫ ◟) ♡ ◌Ი𐑼 ◞
 
-<br>
-<span style="color: #c9879b;">HUGEE shedletsky kin </span>
-<span style="color: #f1eae1;">doubles DNI</span>
+<br><span style="color: #d2889f;">HUGE shed kin</span>
+<span style="color: ##a6447e;">YUMES/DBL DNI PLSS</span>
 <br>
 
 <img src="ggg.png" width="1000">
