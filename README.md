@@ -3,7 +3,7 @@
 <tr>
 <td width="38%" valign="middle" align="center">
 
-<img src="sss.png" width="800%">
+<img src="sss.png" width="300%">
 
 </td>
 <td width="62%" valign="middle" align="center">
@@ -34,8 +34,3 @@
 <br>
 
 
-
-</td>
-</tr>
-</table>
-</div>
