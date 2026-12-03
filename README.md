@@ -8,12 +8,12 @@
 <tr>
 <td width="45%" align="center">
 
-<img src="sss.png" width="100%">
+<img src="sss.png" width="3000%">
 
 </td>
 <td width="55%" align="center">
 
-<img src="gggg.png" width="100%">
+<img src="gggg.png" width="80%">
 
 <br>
 
@@ -31,7 +31,7 @@
 <span style="color: #f1eae1;">doubles DNI</span>
 <br>
 
-<img src="ggg.png" width="100%">
+<img src="ggg.png" width="80">
 
 <br>
 
