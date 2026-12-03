@@ -1,50 +1,42 @@
-<table width="100%">
-  <table width="100%" cellpadding="5">
 <div align="center">
-
-<table>
+<table width="100%" cellpadding="5">
 <tr>
-<td>
+<td width="38%" valign="middle" align="center">
 
-<table>
-<tr>
-<td width="45%" align="center">
-
-<img src="sss.png" width="1000%">
+<img src="sss.png" width="800%">
 
 </td>
-<td width="55%" align="center">
+<td width="62%" valign="middle" align="center">
 
-<img src="gggg.png" width="100%" style="max-width: 250px;">
-
-<br>
-
-<strong><em>i blockk freelyy <br>
-</em></strong>
+<img src="gggg.png" width="300%">
 
 <br><br>
 
-**̣ ۫ ִ⑅ | ͜͝  𓈒 zeph ᵒᵘ zimt ׅ˙ **
+<span style="color: #d2889f;"><b><i>̣ ۫ ִ⑅ | ͜͝  𓈒 zeph ᵒᵘ zimt ׅ˙</i></b></span>
+<br>
+<span style="color: #e2b1b6;"><b><i>aଘ(⸝⸝◞ ̫ ◟) ♡ ◌Ი𐑼 ◞</i></b></span>
 
-ଘ(⸝⸝◞ ̫ ◟) ♡ ◌Ი𐑼 ◞
+<br><br>
 
+<span style="color: #d2889f;">«────── « ⋅ʚ♡ɞ⋅ » ──────»</span>
 
+<br><br>
 
-<br><span style="color: #d2889f;">HUGE shed kin</span>
-<span style="color: ##a6447e;">YUMES/DBL DNI PLSS</span>
+<span style="color: #f3eae2;">̣ ݄ ׄ ̼  shedletsky heavykinॱॢִ۫ᥤᣟ .</span>
+
+<br><br>
+
+<span style="color: #704278;">YUMES/DBL DNI PLSS</span>
+
+<br><br>
+
+<img src="ggg.png" width=""2000%">
+
 <br>
 
-<img src="ggg.png" width="1000">
-
-<br>
 
 
 </td>
 </tr>
 </table>
-
-</td>
-</tr>
-</table>
-
 </div>
