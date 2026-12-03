@@ -30,7 +30,7 @@
 
 <br><br>
 
-<img src="ggg.png" width=""2000%">
+<img src="ggg.png" width="2000%">
 
 <br>
 
