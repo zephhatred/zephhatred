@@ -13,7 +13,7 @@
 </td>
 <td width="55%" align="center">
 
-<img src="gggg.pngL" width="100%">
+<img src="gggg.png" width="100%">
 
 <br>
 
@@ -31,7 +31,7 @@
 <span style="color: #f1eae1;">doubles DNI</span>
 <br>
 
-<img src="YOUR-SECOND-IMAGE-URL" width="100%">
+<img src="ggg.png" width="100%">
 
 <br>
 
