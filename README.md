@@ -1,6 +1,7 @@
 <div align="center">
 
 <tr>
+  <table width="30%" cellpadding="5">
 <td width="63%" valign="middle" align="center">
 
 <img src="sss.png" width="500000%">
