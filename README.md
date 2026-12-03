@@ -26,7 +26,7 @@
 
 ଘ(⸝⸝◞ ̫ ◟) ♡ ◌Ი𐑼 ◞
 
-</td>
+
 
 <br><span style="color: #d2889f;">HUGE shed kin</span>
 <span style="color: ##a6447e;">YUMES/DBL DNI PLSS</span>
