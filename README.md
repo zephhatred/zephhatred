@@ -8,7 +8,7 @@
 
 </td>
 <td width="62%" valign="middle" align="center">
-  <img align = center width="1014" height="128" img src="gggg.png" src="image source" /> 
+  <img align = center width="1014" height="728" img src="gggg.png" src="image source" /> 
 
 <br><br>
 
