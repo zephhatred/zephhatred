@@ -8,7 +8,7 @@
 <tr>
 <td width="45%" align="center">
 
-<img src="sss.png" width="3000%">
+<img src="sss.png" width="1000%">
 
 </td>
 <td width="55%" align="center">
