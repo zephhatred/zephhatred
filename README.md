@@ -26,7 +26,7 @@
 
 <br><br>
 
-<span style="color: #704278;">YUMES/DBL DNI PLSS</span>
+<span style="color:#704278;">YUMES/DBL DNI PLSS</span>
 
 
 <img src="ggg.png" width="2000%">
