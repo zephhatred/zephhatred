@@ -1,4 +1,5 @@
 <table width="100%">
+  <table width="100%" cellpadding="5">
 <div align="center">
 
 <table>
