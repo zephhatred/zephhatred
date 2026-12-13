@@ -14,7 +14,7 @@
 
 <span style="color: #d2889f;">̣ ۫ ִ⑅ | ͜͝  𓈒 zeph ᵒᵘ zimt ׅ˙</i></b></span>
 <br>
-<Text style="color: #e2b1b6;"><b><i>aଘ(⸝⸝◞ ̫ ◟) ♡ ◌Ი𐑼 ◞</i></b></span>
+<p Text style="color: #e2b1b6;">ଘ(⸝⸝◞ ̫ ◟) ♡ ◌Ი𐑼 ◞ p>
 
 <br><br>
 
