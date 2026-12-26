@@ -1,9 +1,8 @@
 <div align="center">
-<table width="100%" cellpadding="5">
-<tr>
+
 <td width="38%" valign="middle" align="center">
 
-<img src="sss.png" width="100%">
+<img src="sss.png" width="1000000%">
 
 </td>
 <td width="62%" valign="middle" align="center">
