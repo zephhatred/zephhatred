@@ -27,7 +27,7 @@ $\tiny \color{#bc96cd}{\text{ ݄ ׄ ̼  shedletsky heavykinॱॢִ۫ᥤᣟ}}$
 </p>
 
 <p align=CENTER>
-$\tiny \color{8a8bda}{\text{YUMES/DBL DNI PLSS}}$
+$\tiny \color{#8a8bda}{\text{YUMES/DBL DNI PLSS}}$
 </p>
 
 <img src="ggg.png" width="10000%">
