@@ -1,7 +1,7 @@
 <div align="center">
 <div align="center">
 <table width="10%" cellpadding="1">
-<td width="50%" valign="middle" align="center">
+<td width="80%" valign="middle">
 
 <img src="sss.png" width="50%">
 
