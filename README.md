@@ -4,7 +4,7 @@
 
 <img src="sss.png" width="70%">
 
-</td>
+
 <td width="62%" valign="middle" align="center">
 
 <img src="gggg.png" width="1000%">
