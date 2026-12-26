@@ -1,6 +1,6 @@
 <picture>
-<img align= center width="600" height="500"img src="sss.png"src="image source"/>
-<img align= center width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/f52b77da-ef2a-49fc-9afa-1a0db7c721be" />
+<img align= left width="600" height="500"img src="sss.png"src="image source"/>
+<img align= right width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/f52b77da-ef2a-49fc-9afa-1a0db7c721be" />
 </picture>
 
 <p align=right>
@@ -26,4 +26,3 @@ $\tiny \color{8a8bda}{\text{YUMES/DBL DNI PLSS}}$
 <picture>
 <img align= "right" width= "400" height= "200" src="ggg.png" width="2000%">
 </picture>
-
