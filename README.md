@@ -3,7 +3,7 @@
 <table width="10%" cellpadding="3">
 <td width="80%" valign="middle" align="center">
 
-<img src="sss.png" width="10000%">
+<img src="sss.png" width="80%">
 
 </td>
 <td width="62%" valign="middle" align="center">
