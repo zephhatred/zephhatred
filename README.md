@@ -1,7 +1,14 @@
-<picture>
-<img align= left width="600" height="500"img src="sss.png"src="image source"/>
-<img align= right width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/f52b77da-ef2a-49fc-9afa-1a0db7c721be" />
-</picture>
+<div align="center">
+<table width="100%" cellpadding="5">
+<tr>
+<td width="38%" valign="middle" align="center">
+
+<img src="IMAGE-LINK-1" width="100%">
+
+</td>
+<td width="62%" valign="middle" align="center">
+
+<img src="BANNER-LINK" width="100%">
 
 <p align=right>
 $\tiny \color{#f5e6fa}{\text{>̣ ۫ ִ⑅ | ͜͝  𓈒 zeph ᵒᵘ zimt ׅ˙}}$
@@ -23,6 +30,7 @@ $\tiny \color{#bc96cd}{\text{ ݄ ׄ ̼  shedletsky heavykinॱॢִ۫ᥤᣟ}}$
 $\tiny \color{8a8bda}{\text{YUMES/DBL DNI PLSS}}$
 </p>
 
-<picture>
-<img align= "right" width= "400" height= "200" src="ggg.png" width="2000%">
-</picture>
+
+<br><br>
+
+<img src="IMAGE-LINK-2" width="100%">
