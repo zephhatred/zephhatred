@@ -1,35 +1,29 @@
-<div align="center">
+<picture>
+<img align= center width="600" height="500"img src="sss.png"src="image source"/>
+<img align= center width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/f52b77da-ef2a-49fc-9afa-1a0db7c721be" />
+</picture>
 
-<tr>
-  <table width="30000%" cellpadding="2">
-<td width="63%" valign="middle" align="center">
-<img align=left width="1000"height="1012"img src="sss.png"src="image source"/>
+<p align=right>
+$\tiny \color{#f5e6fa}{\text{>̣ ۫ ִ⑅ | ͜͝  𓈒 zeph ᵒᵘ zimt ׅ˙}}$
+</p>
 
+<p align=right>
+$\tiny \color{#f1c3dd}{\text{>ଘ(⸝⸝◞ ̫ ◟) ♡ ◌Ი𐑼 ◞ }}$
+</p>
 
-</td>
-<td width="62%" valign="middle" align="center">
-  <img align = center width="1014" height="728" img src="gggg.png" src="image source" /> 
+<p align=right>
+$\small \color{#eda0bf}{\text{>«────── « ⋅ʚ♡ɞ⋅ » ──────»}}$
+</p>
 
-<br><br>
+<p align=right>
+$\tiny \color{#bc96cd}{\text{ ݄ ׄ ̼  shedletsky heavykinॱॢִ۫ᥤᣟ}}$
+</p>
 
-<span style="color: #d2889f;">̣ ۫ ִ⑅ | ͜͝  𓈒 zeph ᵒᵘ zimt ׅ˙</i></b></span>
-<br>
-<p Text style="color: #e2b1b6;">ଘ(⸝⸝◞ ̫ ◟) ♡ ◌Ი𐑼 ◞ 
+<p align=right>
+$\tiny \color{8a8bda}{\text{YUMES/DBL DNI PLSS}}$
+</p>
 
-<br><br>
-
-<span style="color: #d2889f;">«────── « ⋅ʚ♡ɞ⋅ » ──────»</span>
-
-<br><br>
-
-<span style="color: #f3eae2;">̣ ݄ ׄ ̼  shedletsky heavykinॱॢִ۫ᥤᣟ .</span>
-
-<br><br>
-
-<span style="color:#704278;">YUMES/DBL DNI PLSS</span>
-
-
-<img src="ggg.png" width="2000%">
-
-<br>
+<picture>
+<img align= "right" width= "400" height= "200" src="ggg.png" width="2000%">
+</picture>
 
