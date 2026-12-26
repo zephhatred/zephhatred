@@ -18,7 +18,7 @@ $\tiny \color{#f5e6fa}{\text{>̣ ۫ ִ⑅ | ͜͝  𓈒 zeph ᵒᵘ zimt ׅ˙}}$
 $\tiny \color{#f1c3dd}{\text{>ଘ(⸝⸝◞ ̫ ◟) ♡ ◌Ი𐑼 ◞ }}$
 </p>
 
-<p align=CENTER>
+<p align=LEFT>
 $\small \color{#eda0bf}{\text{>«────── « ⋅ʚ♡ɞ⋅ » ──────»}}$
 </p>
 
