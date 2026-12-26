@@ -18,7 +18,7 @@ $\tiny \color{#f5e6fa}{\text{>̣ ۫ ִ⑅ | ͜͝  𓈒 zeph ᵒᵘ zimt ׅ˙}}$
 $\tiny \color{#f1c3dd}{\text{>ଘ(⸝⸝◞ ̫ ◟) ♡ ◌Ი𐑼 ◞ }}$
 </p>
 
-<p align=LEFT>
+<p align=CENTER>
 $\small \color{#eda0bf}{\text{>«────── « ⋅ʚ♡ɞ⋅ » ──────»}}$
 </p>
 
@@ -26,11 +26,8 @@ $\small \color{#eda0bf}{\text{>«────── « ⋅ʚ♡ɞ⋅ » ──�
 $\tiny \color{#bc96cd}{\text{ ݄ ׄ ̼  shedletsky heavykinॱॢִ۫ᥤᣟ}}$
 </p>
 
-<p align=right>
+<p align=CENTER>
 $\tiny \color{8a8bda}{\text{YUMES/DBL DNI PLSS}}$
 </p>
-
-
-<br><br>
 
 <img src="ggg.png" width="10000%">
