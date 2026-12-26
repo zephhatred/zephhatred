@@ -33,4 +33,4 @@ $\tiny \color{8a8bda}{\text{YUMES/DBL DNI PLSS}}$
 
 <br><br>
 
-<img src="IMAGE-LINK-2" width="100%">
+<img src="ggg.png" width="10000%">
