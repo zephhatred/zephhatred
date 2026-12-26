@@ -10,19 +10,19 @@
 
 <img src="BANNER-LINK" width="100%">
 
-<p align=right>
+<p align=CENTER>
 $\tiny \color{#f5e6fa}{\text{>̣ ۫ ִ⑅ | ͜͝  𓈒 zeph ᵒᵘ zimt ׅ˙}}$
 </p>
 
-<p align=right>
+<p align=CENTER>
 $\tiny \color{#f1c3dd}{\text{>ଘ(⸝⸝◞ ̫ ◟) ♡ ◌Ი𐑼 ◞ }}$
 </p>
 
-<p align=right>
+<p align=CENTER>
 $\small \color{#eda0bf}{\text{>«────── « ⋅ʚ♡ɞ⋅ » ──────»}}$
 </p>
 
-<p align=right>
+<p align=CENTER>
 $\tiny \color{#bc96cd}{\text{ ݄ ׄ ̼  shedletsky heavykinॱॢִ۫ᥤᣟ}}$
 </p>
 
