@@ -8,7 +8,7 @@
 </td>
 <td width="62%" valign="middle" align="center">
 
-<img src="BANNER-LINK" width="100%">
+<img src="gggg.png" width="100%">
 
 <p align=CENTER>
 $\tiny \color{#f5e6fa}{\text{>̣ ۫ ִ⑅ | ͜͝  𓈒 zeph ᵒᵘ zimt ׅ˙}}$
