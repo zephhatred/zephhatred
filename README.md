@@ -1,31 +1,29 @@
-<div align="center">
-<table width="3%" cellpadding="1">
-<td width="70%">
-<img src="sss.png" width="70%">
 
+<table width="100%" cellpadding="5">
+<td width="66%" valign="middle" align="center">
+<img src="sss.png" width="80%">
 
-<td width="62%" valign="middle" align="center">
-
-<img src="gggg.png" width="1000%">
+  <td width="80%" valign="middle" align="center">
+<img src="gggg.png" width="80%">
 
 <p align=CENTER>
-$\tiny \color{#f5e6fa}{\text{>̣ ۫ ִ⑅ | ͜͝  𓈒 zeph ᵒᵘ zimt ׅ˙}}$
+$\large \color{#f5e6fa}{\text{>̣ ۫ ִ⑅ | ͜͝  𓈒 zeph ᵒᵘ zimt ׅ˙}}$
 </p>
 
 <p align=CENTER>
-$\tiny \color{#f1c3dd}{\text{>ଘ(⸝⸝◞ ̫ ◟) ♡ ◌Ი𐑼 ◞ }}$
+$\large \color{#f1c3dd}{\text{>ଘ(⸝⸝◞ ̫ ◟) ♡ ◌Ი𐑼 ◞ }}$
 </p>
 
 <p align=CENTER>
-$\small \color{#eda0bf}{\text{>«────── « ⋅ʚ♡ɞ⋅ » ──────»}}$
+$\large \color{#eda0bf}{\text{>«────── « ⋅ʚ♡ɞ⋅ » ──────»}}$
 </p>
 
 <p align=CENTER>
-$\tiny \color{#bc96cd}{\text{ ݄ ׄ ̼  shedletsky heavykinॱॢִ۫ᥤᣟ}}$
+$\large \color{#bc96cd}{\text{ ݄ ׄ ̼  shedletsky heavykinॱॢִ۫ᥤᣟ}}$
 </p>
 
 <p align=CENTER>
-$\tiny \color{#8a8bda}{\text{YUMES/DBL DNI PLSS}}$
+$\large \color{#8a8bda}{\text{YUMES/DBL DNI PLSS}}$
 </p>
 
 <img src="ggg.png" width="10000%">
