@@ -26,4 +26,18 @@ $\large \color{#bc96cd}{\text{ ݄ ׄ ̼  shedletsky heavykinॱॢִ۫ᥤᣟ}}$
 $\large \color{#8a8bda}{\text{YUMES/DBL DNI PLSS}}$
 </p>
 
+<p align=CENTER>
+<details>
+<summary> $\large \color{#8a8bda}{\text{ ݄ ׄ ̼ nominations!!}}$ </summary>
+
+$\large \color{#8a8bda}{\text{₊⊹⁀➴Ivan and Shedletsky°˖𓍢ִ໋ :}}$ <u>[Royaltown](https://github.com/royal-town)</u>
+</p>
+
+$\large \color{#8a8bda}{\text{✦ : Travis Rapid:}}$ <u>[SPECTERS-PUPPETS](https://github.com/SPECTERS-PUPPETS)</u>
+
+$\large \color{#8a8bda}{\text{಄ Germany:}}$ <u>[everypony](https://github.com/pt-everypony)</u>
+
+</details>
+
+
 <img src="ggg.png" width="10000%">
