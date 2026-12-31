@@ -19,11 +19,11 @@ $\large \color{#eda0bf}{\text{>«────── « ⋅ʚ♡ɞ⋅ » ──�
 </p>
 
 <p align=CENTER>
-$\large \color{#bc96cd}{\text{ ݄ ׄ ̼  shedletsky heavykinॱॢִ۫ᥤᣟ}}$
+$\large \color{#bc96cd}{\text{ ݄ ׄ ̼  freely c+h or int w me anytimeॱॢִ۫ᥤᣟ}}$
 </p>
 
 <p align=CENTER>
-$\large \color{#8a8bda}{\text{YUMES/DBL DNI PLSS}}$
+$\large \color{#8a8bda}{\text{↓↓↓ YUMES/DBL DNI PLSS}}$
 </p>
 
 <p align=CENTER>
