@@ -1,10 +1,10 @@
 
 <table width="100%" cellpadding="5">
 <td width="66%" valign="middle" align="center">
-<img src="sss.png" width="80%">
+<img src="S.png" width="80%">
 
   <td width="80%" valign="middle" align="center">
-<img src="gggg.png" width="80%">
+<img src="Q.png" width="1000%">
 
 <p align=CENTER>
 $\large \color{#f5e6fa}{\text{>̣ ۫ ִ⑅ | ͜͝  𓈒 zeph ᵒᵘ zimt ׅ˙}}$
@@ -40,4 +40,4 @@ $\large \color{#8a8bda}{\text{಄ Germany:}}$ <u>[everypony](https://github.com/
 </details>
 
 
-<img src="ggg.png" width="10000%">
+<img src="D.png" width="80%">
